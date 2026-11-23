@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:29:52 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 16:51:10 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/23 18:26:57 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	dst_len;
 	size_t	src_len;
-	size_t 	i;
+	size_t	i;
 
 	dst_len = 0;
 	while (dst_len < size && dst[dst_len])
