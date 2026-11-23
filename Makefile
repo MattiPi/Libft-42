@@ -6,7 +6,7 @@
 #    By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/23 11:38:31 by mpirozzi          #+#    #+#              #
-#    Updated: 2026/11/23 15:01:17 by mpirozzi         ###   ########.fr        #
+#    Updated: 2026/11/23 15:20:39 by mpirozzi         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -19,7 +19,8 @@ SRCS =	ft_isalpha.c \
 		ft_isprint.c \
 		ft_strlen.c \
 		ft_memset.c \
-		ft_bzero.c
+		ft_bzero.c \
+		ft_memcpy.c
 
 OBJS = $(SRCS:.c=.o)
 
