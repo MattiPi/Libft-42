@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:42:31 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 17:36:01 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/23 17:47:12 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,6 +33,7 @@ int		ft_toupper(int c);
 int		ft_tolower(int c);
 char	*ft_strchr(const char *s, int c);
 char	*ft_strrchr(const char *s, int c);
+int		ft_strncmp(const char *s1, const char *s2, size_t n);
 int		ft_atoi(const char *nptr);
 
 #endif

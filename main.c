@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:56:23 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 17:42:57 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/23 17:54:41 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,6 @@
 
 int	main(void)
 {
-	printf("%d\n", ft_atoi("-1283cd123"));
+	printf("%d\n", ft_strncmp("cieo", "ciau", 3));
 	return (0);
 }
