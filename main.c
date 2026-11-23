@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:56:23 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 16:56:37 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/23 17:10:18 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,6 @@
 
 int	main(void)
 {
-	printf("%c\n", (char)ft_toupper('Z'));
+	printf("%s\n", ft_strchr("ciao", 'i'));
 	return (0);
 }
