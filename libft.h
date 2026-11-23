@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:42:31 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 18:41:41 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/23 18:52:06 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,5 +39,6 @@ int		ft_memcmp(const void *s1, const void *s2, size_t n);
 char	*ft_strnstr(const char *big, const char *little, size_t len);
 int		ft_atoi(const char *nptr);
 void	*ft_calloc(size_t nmemb, size_t size);
+char	*ft_strdup(const char *s);
 
 #endif
