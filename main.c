@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:56:23 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 15:28:33 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/23 16:56:37 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,6 @@
 
 int	main(void)
 {
-	char	dest[] = "ciao";
-
-	printf("%s\n", (char *)ft_memcpy(dest, "margarit", 3));
+	printf("%c\n", (char)ft_toupper('Z'));
 	return (0);
 }
