@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 18:51:20 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/23 18:57:31 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/24 13:17:03 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ char	*ft_strdup(const char *s)
 
 	size = ft_strlen(s) + 1;
 	dup = (char *)malloc(sizeof(char) * size);
-	if (dup == NULL)
+	if (!dup)
 		return (NULL);
 	i = 0;
 	while (i < size)
