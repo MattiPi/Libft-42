@@ -6,7 +6,7 @@
 /*   By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:56:23 by mpirozzi          #+#    #+#             */
-/*   Updated: 2026/11/24 13:22:06 by mpirozzi         ###   ########.fr       */
+/*   Updated: 2026/11/24 13:30:23 by mpirozzi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,10 @@
 
 int	main(void)
 {
-    char	*sub;
+    char	*join;
 
-    sub = ft_substr("ciao mondo", 4, 5);
-    printf("%s\n", sub); // mondo
-    free(sub);
+    join = ft_strjoin("ciao ", "mondo");
+    printf("%s\n", join);
+    free(join);
     return (0);
 }
