@@ -13,12 +13,21 @@
 #include "libft.h"
 #include <stdio.h>
 
+char	upper_at_even_index(unsigned int i, char c)
+{
+	if (i % 2 == 0)
+		return (ft_toupper(c));
+	return (c);
+}
+
 int	main(void)
 {
-	char	*num;
+	char	*result;
 
-	num = ft_itoa(-12873);
-	printf("%s\n", num);
-	free (num);
+	result = ft_strmapi("hello", upper_at_even_index);
+	if (!result)
+		return (1);
+	printf("%s\n", result);
+	free(result);
 	return (0);
 }
