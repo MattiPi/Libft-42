@@ -12,16 +12,35 @@
 
 #include "libft.h"
 #include <stdio.h>
-#include <fcntl.h>
 
 int	main(void)
 {
-	int	fd;
+	t_list	*list;
+	t_list	*current;
+	t_list	*next;
+	t_list	*node;
 
-	fd = open("ciao.txt", O_RDWR);
-	if (fd > 0)
-		ft_putnbr_fd(-17823, fd);
-	else
-		write(2, "mannaggia", 9);
+	list = NULL;
+	node = ft_lstnew("terzo");
+	ft_lstadd_front(&list, node);
+	node = ft_lstnew("secondo");
+	ft_lstadd_front(&list, node);
+	node = ft_lstnew("primo");
+	ft_lstadd_front(&list, node);
+	printf("Dimensione lista: %d\n", ft_lstsize(list));
+	printf("Contenuto della lista:\n");
+	current = list;
+	while (current)
+	{
+		printf("- %s\n", (char *)current->content);
+		current = current->next;
+	}
+	current = list;
+	while (current)
+	{
+		next = current->next;
+		free(current);
+		current = next;
+	}
 	return (0);
 }
