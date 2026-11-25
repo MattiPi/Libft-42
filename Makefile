@@ -6,7 +6,7 @@
 #    By: mpirozzi <mpirozzi@student.42firenze.it    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/23 11:38:31 by mpirozzi          #+#    #+#              #
-#    Updated: 2026/11/25 18:28:14 by mpirozzi         ###   ########.fr        #
+#    Updated: 2026/11/25 18:34:55 by mpirozzi         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -48,7 +48,8 @@ SRCS =	ft_isalpha.c \
 		ft_putnbr_fd.c \
 		ft_lstnew.c \
 		ft_lstadd_front.c \
-		ft_lstsize.c
+		ft_lstsize.c \
+		ft_lstlast.c
 
 OBJS = $(SRCS:.c=.o)
 
