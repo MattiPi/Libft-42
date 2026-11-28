@@ -27,7 +27,7 @@ linked-list type through [`libft.h`](./libft.h).
   `ft_lstiter`, and `ft_lstmap`.
 
 Functions that allocate memory return dynamically allocated results where
-specified; callers are responsible for freeing those results. Linked-list
+specified (callers are responsible for freeing those results). Linked-list
 deletion and clearing functions use the supplied callback to release node
 contents.
 
@@ -58,6 +58,3 @@ Available Makefile targets:
 - The **Libft project subject** supplied by 42.
 - The C library and system-call manual pages for the corresponding functions
   (for example, `man 3 strlen`, `man 3 memcpy`, `man 3 malloc`).
-- AI assistance was used to review the existing implementation and Makefile,
-  and to help draft this README. It was not used to write the library
-  implementations.
