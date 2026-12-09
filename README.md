@@ -1,6 +1,8 @@
 *This project has been created as part of the 42 curriculum by mpirozzi.*
 
-# Description
+# Libft
+
+## Description
 
 Libft is a C library that reimplements standard C utility functions and adds
 string, output, and linked-list helpers. The goal is to understand how these
@@ -10,7 +12,7 @@ projects.
 The library is built as `libft.a` and exposes its functions and the `t_list`
 linked-list type through [`libft.h`](./libft.h).
 
-## Library contents
+### Library contents
 
 - **Character checks:** `ft_isalpha`, `ft_isdigit`, `ft_isalnum`,
   `ft_isascii`, and `ft_isprint`.
@@ -31,7 +33,7 @@ specified (callers are responsible for freeing those results). Linked-list
 deletion and clearing functions use the supplied callback to release node
 contents.
 
-# Instructions
+## Instructions
 
 Build the static library from the repository root:
 
@@ -46,15 +48,19 @@ program, include `libft.h` and link against the archive:
 cc -Wall -Wextra -Werror your_program.c -L. -lft -o your_program
 ```
 
-Available Makefile targets:
+Available `Makefile` targets:
 
 - `make` or `make all`: build `libft.a`.
 - `make clean`: remove object files.
 - `make fclean`: remove object files and `libft.a`.
 - `make re`: rebuild the library from scratch.
 
-# Resources
+## Resources
 
-- The **Libft project subject** supplied by 42.
-- The C library and system-call manual pages for the corresponding functions
-  (for example, `man 3 strlen`, `man 3 memcpy`, `man 3 malloc`).
+- [man 3](https://man7.org/linux/man-pages/dir_section_3.html) - manual pages for the corresponding functions (for example, `man 3 strlen`, `man 3 memcpy`)
+- [man 1 ar](https://man7.org/linux/man-pages/man1/ar.1.html) - manual page for archive creations
+- [42 libft subject](#) - project requirements
+
+### AI usage
+
+AI used only to clarify `Makefile` syntax.
